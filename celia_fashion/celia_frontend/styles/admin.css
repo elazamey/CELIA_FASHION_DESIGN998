@@ -1,0 +1,408 @@
+/* Admin Panel Styles for Celia Fashion */
+
+/* Import Tailwind CSS */
+@import 'tailwindcss/base';
+@import 'tailwindcss/components';
+@import 'tailwindcss/utilities';
+
+/* Custom animations */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideInRight {
+  from {
+    opacity: 0;
+    transform: translateX(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+/* Animation classes */
+.animate-fade-in-up {
+  animation: fadeInUp 0.6s ease-out;
+}
+
+.animate-slide-in-right {
+  animation: slideInRight 0.4s ease-out;
+}
+
+.animate-pulse-slow {
+  animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+/* Custom scrollbar for admin panel */
+.admin-scrollbar::-webkit-scrollbar {
+  width: 6px;
+}
+
+.admin-scrollbar::-webkit-scrollbar-track {
+  background: #f1f5f9;
+  border-radius: 3px;
+}
+
+.admin-scrollbar::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 3px;
+}
+
+.admin-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Sidebar styles */
+.admin-sidebar {
+  background: linear-gradient(180deg, #1f2937 0%, #111827 100%);
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+.admin-sidebar-nav-item {
+  @apply relative group flex items-center px-3 py-2 text-sm font-medium rounded-md transition-all duration-200 ease-in-out;
+}
+
+.admin-sidebar-nav-item:hover {
+  @apply bg-gray-800 text-white transform scale-105;
+}
+
+.admin-sidebar-nav-item.active {
+  @apply bg-gradient-to-r from-purple-600 to-pink-600 text-white shadow-lg;
+}
+
+.admin-sidebar-nav-item.active::before {
+  content: '';
+  position: absolute;
+  right: -4px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 4px;
+  height: 24px;
+  background: linear-gradient(180deg, #8b5cf6, #ec4899);
+  border-radius: 2px;
+}
+
+/* Header styles */
+.admin-header {
+  backdrop-filter: blur(10px);
+  background: rgba(255, 255, 255, 0.95);
+  border-bottom: 1px solid rgba(229, 231, 235, 0.8);
+}
+
+/* Dashboard card styles */
+.dashboard-card {
+  @apply bg-white rounded-lg shadow-sm border border-gray-200 transition-all duration-300 ease-in-out;
+  background: linear-gradient(145deg, #ffffff 0%, #f8fafc 100%);
+}
+
+.dashboard-card:hover {
+  @apply shadow-lg transform translate-y-[-2px];
+  box-shadow: 0 10px 25px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}
+
+/* KPI Card styles */
+.kpi-card {
+  @apply bg-white rounded-lg shadow-sm border border-gray-200 overflow-hidden transition-all duration-300 ease-in-out;
+  background: linear-gradient(145deg, #ffffff 0%, #fafafa 100%);
+}
+
+.kpi-card:hover {
+  @apply shadow-xl transform translateY(-4px) scale-105;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+}
+
+.kpi-icon {
+  @apply p-3 rounded-lg shadow-md;
+  background: linear-gradient(135deg, var(--kpi-color), var(--kpi-color-dark));
+}
+
+.kpi-value {
+  @apply text-2xl font-bold text-gray-900;
+  background: linear-gradient(135deg, #1f2937, #374151);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.kpi-change {
+  @apply flex items-center text-sm font-medium;
+}
+
+.kpi-change.positive {
+  @apply text-green-600;
+}
+
+.kpi-change.negative {
+  @apply text-red-600;
+}
+
+/* Chart container styles */
+.chart-container {
+  @apply bg-white rounded-lg shadow-sm border border-gray-200 p-6;
+  background: linear-gradient(145deg, #ffffff 0%, #fafafa 100%);
+}
+
+.chart-title {
+  @apply text-lg font-semibold text-gray-900 mb-6 text-right;
+}
+
+/* Activity card styles */
+.activity-card {
+  @apply bg-white rounded-lg shadow-sm border border-gray-200;
+  background: linear-gradient(145deg, #ffffff 0%, #fefefe 100%);
+}
+
+.activity-item {
+  @apply flex items-start space-x-4 space-x-reverse p-4 hover:bg-gray-50 transition-colors duration-200;
+}
+
+.activity-icon {
+  @apply flex-shrink-0 w-8 h-8 rounded-full flex items-center justify-center;
+}
+
+.activity-icon.info {
+  @apply bg-blue-100 text-blue-600;
+}
+
+.activity-icon.success {
+  @apply bg-green-100 text-green-600;
+}
+
+.activity-icon.warning {
+  @apply bg-yellow-100 text-yellow-600;
+}
+
+.activity-icon.error {
+  @apply bg-red-100 text-red-600;
+}
+
+.activity-content {
+  @apply flex-1 min-w-0;
+}
+
+.activity-title {
+  @apply text-sm font-medium text-gray-900 text-right;
+}
+
+.activity-description {
+  @apply text-sm text-gray-500 text-right;
+}
+
+.activity-timestamp {
+  @apply text-xs text-gray-400 mt-1 text-right;
+}
+
+/* Quick Actions styles */
+.quick-action-item {
+  @apply flex items-center p-4 border border-gray-200 rounded-lg hover:bg-gray-50 transition-all duration-200 cursor-pointer;
+  background: linear-gradient(145deg, #ffffff 0%, #fafafa 100%);
+}
+
+.quick-action-item:hover {
+  @apply border-purple-300 shadow-md transform scale-105;
+  box-shadow: 0 4px 6px -1px rgba(139, 92, 246, 0.1), 0 2px 4px -1px rgba(139, 92, 246, 0.06);
+}
+
+.quick-action-icon {
+  @apply p-2 rounded-md ml-4;
+  background: linear-gradient(135deg, var(--action-color), var(--action-color-dark));
+}
+
+.quick-action-content {
+  @apply flex-1 text-right;
+}
+
+.quick-action-title {
+  @apply text-sm font-medium text-gray-900;
+}
+
+.quick-action-description {
+  @apply text-sm text-gray-500;
+}
+
+/* Button styles */
+.btn-admin {
+  @apply inline-flex items-center px-4 py-2 border border-transparent text-sm font-medium rounded-md shadow-sm text-white transition-all duration-200 ease-in-out;
+}
+
+.btn-admin:hover {
+  @apply transform scale-105 shadow-lg;
+}
+
+.btn-admin:focus {
+  @apply outline-none ring-2 ring-offset-2;
+}
+
+.btn-primary {
+  @apply bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-700 hover:to-pink-700 focus:ring-purple-500;
+}
+
+.btn-secondary {
+  @apply bg-gradient-to-r from-gray-600 to-gray-700 hover:from-gray-700 hover:to-gray-800 focus:ring-gray-500;
+}
+
+.btn-success {
+  @apply bg-gradient-to-r from-green-600 to-green-700 hover:from-green-700 hover:to-green-800 focus:ring-green-500;
+}
+
+.btn-danger {
+  @apply bg-gradient-to-r from-red-600 to-red-700 hover:from-red-700 hover:to-red-800 focus:ring-red-500;
+}
+
+.btn-warning {
+  @apply bg-gradient-to-r from-yellow-600 to-yellow-700 hover:from-yellow-700 hover:to-yellow-800 focus:ring-yellow-500;
+}
+
+/* Loading styles */
+.admin-loading {
+  @apply flex items-center justify-center p-8;
+}
+
+.admin-spinner {
+  @apply animate-spin rounded-full border-b-2 border-purple-600;
+}
+
+/* Status badges */
+.status-badge {
+  @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium;
+}
+
+.status-badge.active {
+  @apply bg-green-100 text-green-800;
+}
+
+.status-badge.inactive {
+  @apply bg-gray-100 text-gray-800;
+}
+
+.status-badge.draft {
+  @apply bg-yellow-100 text-yellow-800;
+}
+
+.status-badge.published {
+  @apply bg-blue-100 text-blue-800;
+}
+
+.status-badge.scheduled {
+  @apply bg-purple-100 text-purple-800;
+}
+
+.status-badge.out_of_stock {
+  @apply bg-red-100 text-red-800;
+}
+
+/* Notification styles */
+.notification {
+  @apply bg-white rounded-lg shadow-lg border border-gray-200 p-4 mb-4;
+}
+
+.notification.info {
+  @apply border-l-4 border-blue-400;
+}
+
+.notification.success {
+  @apply border-l-4 border-green-400;
+}
+
+.notification.warning {
+  @apply border-l-4 border-yellow-400;
+}
+
+.notification.error {
+  @apply border-l-4 border-red-400;
+}
+
+/* Search input styles */
+.admin-search {
+  @apply relative w-full max-w-lg;
+}
+
+.admin-search input {
+  @apply block w-full border-0 py-0 pl-10 pr-0 text-gray-900 placeholder:text-gray-400 focus:ring-0 sm:text-sm;
+  background: linear-gradient(145deg, #ffffff 0%, #f9fafb 100%);
+}
+
+.admin-search-icon {
+  @apply pointer-events-none absolute inset-y-0 left-3 h-5 w-5 text-gray-400;
+}
+
+/* Profile dropdown */
+.profile-dropdown {
+  @apply absolute right-0 z-10 mt-2.5 w-32 origin-top-right rounded-md bg-white py-2 shadow-lg ring-1 ring-gray-900/5;
+  background: linear-gradient(145deg, #ffffff 0%, #fafafa 100%);
+}
+
+/* Mobile responsive styles */
+@media (max-width: 768px) {
+  .admin-sidebar {
+    @apply w-full;
+  }
+  
+  .dashboard-card {
+    @apply mx-2;
+  }
+  
+  .chart-container {
+    @apply p-4;
+  }
+  
+  .admin-search {
+    @apply max-w-xs;
+  }
+}
+
+/* Dark mode support (future enhancement) */
+@media (prefers-color-scheme: dark) {
+  .dashboard-card {
+    @apply bg-gray-800 border-gray-700;
+  }
+  
+  .chart-container {
+    @apply bg-gray-800 border-gray-700;
+  }
+  
+  .activity-item:hover {
+    @apply bg-gray-700;
+  }
+}
+
+/* RTL support */
+[dir="rtl"] .admin-sidebar-nav-item.active::before {
+  right: auto;
+  left: -4px;
+}
+
+[dir="rtl"] .admin-search input {
+  @apply pl-0 pr-10;
+}
+
+/* Print styles */
+@media print {
+  .admin-sidebar,
+  .admin-header {
+    @apply hidden;
+  }
+  
+  .dashboard-card {
+    @apply break-inside-avoid;
+    box-shadow: none;
+    border: 1px solid #e5e7eb;
+  }
+}

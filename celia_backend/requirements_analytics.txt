@@ -1,0 +1,68 @@
+# متطلبات مكتبات التحليل والتنبؤ الذكي
+# Smart Analytics & Prediction Libraries
+
+# مكتبات أساسية
+pandas>=1.5.0
+numpy>=1.20.0
+scipy>=1.9.0
+scikit-learn>=1.1.0
+
+# مكتبات التعلم العميق (اختيارية)
+tensorflow>=2.10.0
+keras>=2.10.0
+
+# مكتبات التحليل الإحصائي
+statsmodels>=0.13.0
+
+# مكتبات التصور
+matplotlib>=3.5.0
+seaborn>=0.11.0
+
+# مكتبات التحسين
+joblib>=1.2.0
+
+# مكتبات إضافية للتحليل المتقدم
+plotly>=5.10.0
+bokeh>=2.4.0
+
+# مكتبات للتفاعل مع Google Sheets
+gspread>=5.7.0
+google-auth>=2.15.0
+google-auth-oauthlib>=0.7.0
+google-auth-httplib2>=0.1.0
+
+# مكتبات التخزين المؤقت
+cachetools>=5.2.0
+
+# مكتبات معالجة البيانات
+openpyxl>=3.0.0
+xlrd>=2.0.0
+
+# مكتبات للزمن والتواريخ
+python-dateutil>=2.8.0
+
+# مكتبات للتعامل مع JSON و YAML
+pyyaml>=6.0
+
+# مكتبات للتعامل مع APIs
+requests>=2.28.0
+httpx>=0.24.0
+
+# مكتبات للتعامل مع قواعد البيانات
+sqlalchemy>=1.4.0
+psycopg2-binary>=2.9.0
+
+# مكتبات لأمان البيانات
+cryptography>=38.0.0
+
+# مكتبات إضافية للتحليل
+tqdm>=4.64.0
+colorama>=0.4.5
+
+# مكتبات اختيارية للحوسبة المتقدمة
+numba>=0.56.0  # لتسريع الكود
+cython>=0.29.0  # للتكامل مع C
+
+# مكتبات للذكاء الاصطناعي (اختيارية)
+# openai>=0.27.0
+# anthropic>=0.3.0

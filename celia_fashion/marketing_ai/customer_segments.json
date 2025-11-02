@@ -1,0 +1,22 @@
+{
+  "new_subscribers": {
+    "criteria": "subscribed_less_than_30_days",
+    "email_frequency": "high",
+    "content_focus": "brand_introduction"
+  },
+  "active_customers": {
+    "criteria": "purchased_last_60_days",
+    "email_frequency": "medium",
+    "content_focus": "new_products"
+  },
+  "vip_customers": {
+    "criteria": "lifetime_value_over_1000_sar",
+    "email_frequency": "high",
+    "content_focus": "exclusive_offers"
+  },
+  "inactive_customers": {
+    "criteria": "no_purchase_last_90_days",
+    "email_frequency": "low",
+    "content_focus": "reactivation"
+  }
+}

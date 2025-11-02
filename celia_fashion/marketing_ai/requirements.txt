@@ -1,0 +1,22 @@
+# متطلبات النظام - Python Packages
+# Requirements for Celia Fashion Marketing AI System
+
+# Basic packages
+schedule==1.2.2
+requests>=2.25.0
+python-dateutil>=2.8.0
+
+# Data analysis and visualization  
+matplotlib>=3.5.0
+seaborn>=0.11.0
+pandas>=1.3.0
+numpy>=1.21.0
+
+# System and utilities
+uuid
+json
+datetime
+random
+typing
+enum
+collections

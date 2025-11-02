@@ -1,0 +1,27 @@
+{
+  "last_updated": "2025-11-01T08:12:18.128848",
+  "config": {
+    "brand_name": "Celia Fashion",
+    "website_url": "https://celiafashion.com",
+    "social_handles": {
+      "instagram": "@celiafashion",
+      "twitter": "@celiafashion",
+      "tiktok": "@celiafashion"
+    },
+    "contact_info": {
+      "email": "info@celiafashion.com",
+      "phone": "+966501234567",
+      "whatsapp": "+966501234567"
+    }
+  },
+  "status": "active",
+  "modules_status": {
+    "content_generator": "active",
+    "social_automation": "active",
+    "email_marketing": "active",
+    "seo_optimizer": "active",
+    "loyalty_program": "active",
+    "analytics_dashboard": "active",
+    "promotion_generator": "active"
+  }
+}

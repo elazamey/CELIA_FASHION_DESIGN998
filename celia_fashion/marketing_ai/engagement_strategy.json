@@ -1,0 +1,26 @@
+{
+  "daily_goals": {
+    "new_followers": 10,
+    "engagement_rate": 5.5,
+    "story_views": 200,
+    "website_clicks": 25
+  },
+  "engagement_actions": {
+    "like_competitor_posts": 20,
+    "follow_target_accounts": 15,
+    "comment_on_relevant_posts": 10,
+    "share_user_content": 3
+  },
+  "content_promotion": {
+    "cross_platform_sharing": true,
+    "story_highlights": true,
+    "save_important_posts": true,
+    "create_collections": true
+  },
+  "audience_interaction": {
+    "respond_to_comments": "within_1_hour",
+    "answer_dms": "within_30_minutes",
+    "acknowledge_mentions": "immediately",
+    "thank_for_shares": true
+  }
+}

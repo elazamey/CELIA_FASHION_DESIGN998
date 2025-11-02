@@ -1,0 +1,464 @@
+/* CELIA FASHION - التصميم الفاخر العام */
+/* استيراد الخطوط من Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+/* تطبيق Tailwind CSS */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* إعدادات أساسية */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-feature-settings: 'kern' 1, 'liga' 1, 'calt' 1, 'pnum' 1, 'tnum' 0, 'onum' 1, 'lnum' 0, 'dlig' 1;
+  }
+  
+  body {
+    @apply bg-ivory-100 text-slate-700 font-body antialiased;
+    font-variant-numeric: oldstyle-nums;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+  
+  /* تحسين الأداء للنصوص */
+  * {
+    font-display: swap;
+  }
+  
+  /* خطوط العناوين */
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading font-semibold;
+    letter-spacing: -0.025em;
+    line-height: 1.2;
+  }
+  
+  h1 {
+    @apply text-4xl md:text-5xl lg:text-6xl text-slate-800;
+  }
+  
+  h2 {
+    @apply text-3xl md:text-4xl lg:text-5xl text-slate-800;
+  }
+  
+  h3 {
+    @apply text-2xl md:text-3xl lg:text-4xl text-slate-800;
+  }
+  
+  h4 {
+    @apply text-xl md:text-2xl lg:text-3xl text-slate-800;
+  }
+  
+  h5 {
+    @apply text-lg md:text-xl lg:text-2xl text-slate-800;
+  }
+  
+  h6 {
+    @apply text-base md:text-lg lg:text-xl text-slate-800;
+  }
+  
+  /* فقرات النص */
+  p {
+    @apply text-base md:text-lg leading-relaxed;
+    color: theme('colors.slate.700');
+  }
+  
+  /* روابط */
+  a {
+    @apply transition-all duration-300 ease-luxury;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 3px;
+  }
+  
+  a:hover {
+    @apply text-gold-600;
+  }
+  
+  /* أزرار أساسية */
+  button {
+    @apply transition-all duration-300 ease-luxury;
+  }
+  
+  /* نماذج */
+  input, textarea, select {
+    @apply transition-all duration-300 ease-luxury;
+  }
+  
+  /* خطوط الكود */
+  code {
+    @apply font-mono text-sm bg-slate-100 px-1 py-0.5 rounded;
+  }
+  
+  pre {
+    @apply font-mono text-sm bg-slate-50 p-4 rounded-lg overflow-x-auto;
+  }
+  
+  blockquote {
+    @apply border-l-4 border-gold-500 pl-6 italic text-slate-600;
+  }
+  
+  /* جداول */
+  table {
+    @apply w-full border-collapse;
+  }
+  
+  th, td {
+    @apply border border-slate-200 px-4 py-2 text-left;
+  }
+  
+  th {
+    @apply bg-slate-50 font-semibold;
+  }
+}
+
+/* مكونات مخصصة */
+@layer components {
+  /* زر فاخر أساسي */
+  .btn-luxury {
+    @apply inline-flex items-center justify-center px-6 py-3 text-base font-medium rounded-xl;
+    @apply bg-gold-500 text-white;
+    @apply hover:bg-gold-600 active:bg-gold-700;
+    @apply transform hover:-translate-y-0.5;
+    @apply shadow-luxury hover:shadow-luxury-md;
+    @apply transition-all duration-300 ease-luxury;
+    @apply focus-luxury focus:outline-none focus:ring-2 focus:ring-gold-500 focus:ring-offset-2;
+    @apply disabled:opacity-50 disabled:cursor-not-allowed disabled:transform-none;
+  }
+  
+  /* زر فاخر ثانوي */
+  .btn-luxury-outline {
+    @apply inline-flex items-center justify-center px-6 py-3 text-base font-medium rounded-xl;
+    @apply bg-transparent text-gold-600 border-2 border-gold-500;
+    @apply hover:bg-gold-500 hover:text-white active:bg-gold-600;
+    @apply transform hover:-translate-y-0.5;
+    @apply shadow-soft hover:shadow-luxury;
+    @apply transition-all duration-300 ease-luxury;
+    @apply focus-luxury focus:outline-none focus:ring-2 focus:ring-gold-500 focus:ring-offset-2;
+    @apply disabled:opacity-50 disabled:cursor-not-allowed disabled:transform-none;
+  }
+  
+  /* زر فاخر خفيف */
+  .btn-luxury-light {
+    @apply inline-flex items-center justify-center px-4 py-2 text-sm font-medium rounded-lg;
+    @apply bg-ivory-200 text-slate-700;
+    @apply hover:bg-gold-200 hover:text-slate-800;
+    @apply transform hover:-translate-y-0.5;
+    @apply shadow-soft hover:shadow-luxury;
+    @apply transition-all duration-300 ease-luxury;
+    @apply focus-luxury focus:outline-none focus:ring-2 focus:ring-gold-500 focus:ring-offset-2;
+    @apply disabled:opacity-50 disabled:cursor-not-allowed disabled:transform-none;
+  }
+  
+  /* بطاقة منتج فاخرة */
+  .product-card {
+    @apply bg-white rounded-2xl shadow-soft hover:shadow-luxury-md;
+    @apply overflow-hidden transform hover:-translate-y-2;
+    @apply transition-all duration-500 ease-luxury;
+    @apply border border-ivory-200 hover:border-gold-200;
+  }
+  
+  .product-card:hover {
+    @apply shadow-luxury-lg;
+  }
+  
+  /* حقل إدخال فاخر */
+  .input-luxury {
+    @apply w-full px-4 py-3 text-base bg-white border-2 border-ivory-300 rounded-xl;
+    @apply placeholder-slate-400 text-slate-700;
+    @apply focus:border-gold-500 focus:ring-0 focus:outline-none;
+    @apply hover:border-ivory-400;
+    @apply transition-all duration-300 ease-luxury;
+  }
+  
+  /* تسمية حقل الإدخال */
+  .label-luxury {
+    @apply block text-sm font-medium text-slate-700 mb-2;
+  }
+  
+  /* حاوية رئيسية */
+  .container-luxury {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+  
+  /* قسم فاخر */
+  .section-luxury {
+    @apply py-16 md:py-24 lg:py-32;
+  }
+  
+  /* رأس قسم */
+  .section-header {
+    @apply text-center mb-12 md:mb-16 lg:mb-20;
+  }
+  
+  .section-title {
+    @apply font-display text-4xl md:text-5xl lg:text-6xl font-semibold;
+    @apply text-slate-800 mb-4;
+    background: linear-gradient(135deg, #F6D869 0%, #F4D04B 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  
+  .section-subtitle {
+    @apply text-lg md:text-xl text-slate-600 max-w-2xl mx-auto;
+    @apply font-light;
+  }
+  
+  /* شبكة منتجات */
+  .products-grid {
+    @apply grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4;
+    @apply gap-6 md:gap-8;
+  }
+  
+  /* شبكة فئات */
+  .categories-grid {
+    @apply grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4;
+    @apply gap-4 md:gap-6;
+  }
+  
+  /* تدرج فاخر */
+  .gradient-luxury {
+    background: linear-gradient(135deg, #FDF6E3 0%, #F5EAC9 50%, #F9F0D8 100%);
+  }
+  
+  .gradient-gold {
+    background: linear-gradient(135deg, #F6D869 0%, #F4D04B 50%, #F2C82D 100%);
+  }
+  
+  /* تأثير النص الذهبي */
+  .text-golden {
+    background: linear-gradient(135deg, #F6D869 0%, #F4D04B 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  
+  /* تأثير النص المضيء */
+  .text-glow {
+    text-shadow: 0 0 10px rgba(246, 216, 105, 0.3);
+  }
+  
+  /* خلفية شفافة */
+  .backdrop-luxury {
+    @apply bg-white bg-opacity-80 backdrop-blur-sm;
+  }
+  
+  /* خط أفقي فاخر */
+  .divider-luxury {
+    @apply w-full h-px bg-gradient-to-r from-transparent via-gold-300 to-transparent;
+    @apply my-8 md:my-12;
+  }
+  
+  /* شريط تقدم */
+  .progress-luxury {
+    @apply w-full bg-ivory-200 rounded-full h-2;
+  }
+  
+  .progress-bar {
+    @apply bg-gold-500 h-2 rounded-full transition-all duration-500 ease-luxury;
+  }
+  
+  /* شارة حالة */
+  .badge {
+    @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium;
+  }
+  
+  .badge-success {
+    @apply bg-green-100 text-green-800;
+  }
+  
+  .badge-warning {
+    @apply bg-yellow-100 text-yellow-800;
+  }
+  
+  .badge-error {
+    @apply bg-red-100 text-red-800;
+  }
+  
+  .badge-info {
+    @apply bg-blue-100 text-blue-800;
+  }
+  
+  .badge-luxury {
+    @apply bg-gold-100 text-gold-800;
+  }
+  
+  /* توست فاخر */
+  .toast-luxury {
+    @apply bg-white border-l-4 border-gold-500 shadow-luxury rounded-r-lg;
+    @apply p-4 mb-4 transform transition-all duration-300 ease-luxury;
+  }
+  
+  .toast-success {
+    @apply border-l-4 border-green-500;
+  }
+  
+  .toast-error {
+    @apply border-l-4 border-red-500;
+  }
+  
+  .toast-warning {
+    @apply border-l-4 border-yellow-500;
+  }
+  
+  .toast-info {
+    @apply border-l-4 border-blue-500;
+  }
+}
+
+/* أدوات مساعدة */
+@layer utilities {
+  /* إخفاء شريط التمرير مع الحفاظ على الوظيفة */
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+  
+  /* تدرج نص ذهبي */
+  .text-gradient-gold {
+    background: linear-gradient(135deg, #F6D869 0%, #F4D04B 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  
+  /* حركة فاخرة للأزرار */
+  .hover-lift {
+    @apply transform transition-all duration-300 ease-luxury;
+  }
+  
+  .hover-lift:hover {
+    @apply -translate-y-1 shadow-luxury-md;
+  }
+  
+  /* حركة شفافة */
+  .hover-opacity {
+    @apply transition-all duration-300 ease-luxury;
+  }
+  
+  .hover-opacity:hover {
+    @apply opacity-80;
+  }
+  
+  /* ظل نص ذهبي */
+  .text-shadow-gold {
+    text-shadow: 0 2px 4px rgba(246, 216, 105, 0.3);
+  }
+  
+  /* خط فاخر */
+  .font-luxury {
+    font-family: 'Playfair Display', serif;
+  }
+  
+  /* حد ذهبي */
+  .border-gold {
+    border-color: theme('colors.gold.500');
+  }
+  
+  /* خلفية زجاجية */
+  .glass-effect {
+    @apply bg-white bg-opacity-20 backdrop-blur-md;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+  }
+  
+  /* خط رمادي خفيف */
+  .text-muted {
+    @apply text-slate-500;
+  }
+  
+  /* مدة حركة مخصصة */
+  .duration-200 { transition-duration: 200ms; }
+  .duration-300 { transition-duration: 300ms; }
+  .duration-500 { transition-duration: 500ms; }
+  .duration-700 { transition-duration: 700ms; }
+  .duration-1000 { transition-duration: 1000ms; }
+  
+  /* منحنيات حركة مخصصة */
+  .ease-luxury { transition-timing-function: cubic-bezier(0.25, 0.46, 0.45, 0.94); }
+  .ease-soft { transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1); }
+  .ease-bounce { transition-timing-function: cubic-bezier(0.68, -0.55, 0.265, 1.55); }
+}
+
+/* تحسينات خاصة بالمتصفحات */
+@layer utilities {
+  /* تحسين عرض الخطوط */
+  .subpixel-antialiased {
+    -webkit-font-smoothing: subpixel-antialiased;
+    -moz-osx-font-smoothing: auto;
+  }
+  
+  /* تحسين الالوان */
+  .backface-hidden {
+    backface-visibility: hidden;
+  }
+  
+  .transform-gpu {
+    transform: translateZ(0);
+  }
+  
+  /* تحسين الأداء */
+  .will-change-transform {
+    will-change: transform;
+  }
+  
+  .will-change-scroll {
+    will-change: scroll-position;
+  }
+}
+
+/* أنماط للطباعة */
+@media print {
+  body {
+    @apply text-black bg-white;
+  }
+  
+  .no-print {
+    display: none !important;
+  }
+  
+  .print-only {
+    display: block !important;
+  }
+  
+  a {
+    @apply text-black no-underline;
+  }
+  
+  .page-break {
+    page-break-after: always;
+  }
+  
+  .avoid-page-break {
+    page-break-inside: avoid;
+  }
+}
+
+/* تحسينات للوضع المظلم */
+@media (prefers-color-scheme: dark) {
+  .dark-mode-auto {
+    @apply bg-slate-800 text-slate-200;
+  }
+}
+
+/* تحسينات الحركة */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after {
+    animation-delay: -1ms !important;
+    animation-duration: 1ms !important;
+    animation-iteration-count: 1 !important;
+    background-attachment: initial !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0s !important;
+    transition-delay: 0s !important;
+  }
+}
+
+/* Admin Panel Styles */
+@import './admin.css';

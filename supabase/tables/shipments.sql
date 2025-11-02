@@ -1,0 +1,23 @@
+CREATE TABLE shipments (
+    id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+    tracking_number TEXT UNIQUE NOT NULL,
+    order_id TEXT NOT NULL,
+    order_number TEXT NOT NULL,
+    zone_id UUID,
+    recipient_name TEXT NOT NULL,
+    recipient_address TEXT NOT NULL,
+    recipient_city TEXT NOT NULL,
+    recipient_state TEXT NOT NULL,
+    recipient_postal_code TEXT NOT NULL,
+    recipient_country TEXT NOT NULL,
+    recipient_phone TEXT,
+    recipient_email TEXT,
+    shipping_cost DECIMAL(10,2) NOT NULL,
+    currency TEXT DEFAULT 'SAR',
+    status TEXT DEFAULT 'created',
+    estimated_delivery TIMESTAMP WITH TIME ZONE,
+    actual_delivery TIMESTAMP WITH TIME ZONE,
+    notes TEXT,
+    created_at TIMESTAMP WITH TIME ZONE DEFAULT NOW(),
+    updated_at TIMESTAMP WITH TIME ZONE DEFAULT NOW()
+);

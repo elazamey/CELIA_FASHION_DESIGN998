@@ -1,0 +1,160 @@
+# Robots.txt مخصص لمتجر CELIA Fashion
+# تم إنشاؤه في: 2025-10-31 14:46:57
+# https://celia-fashion.com/robots.txt
+
+# السماح لجميع محركات البحث بالوصول للصفحات العامة
+User-agent: *
+Allow: /
+Allow: /products
+Allow: /products/*
+Allow: /articles
+Allow: /articles/*
+Allow: /categories
+Allow: /categories/*
+Allow: /tags
+Allow: /tags/*
+Allow: /search
+Allow: /contact
+Allow: /about
+Allow: /images
+Allow: /images/*
+Allow: /api/sitemap.xml
+
+# منع الوصول للمسارات الحساسة والمخصصة
+Disallow: /admin
+Disallow: /admin/*
+Disallow: /dashboard
+Disallow: /dashboard/*
+Disallow: /user
+Disallow: /user/*
+Disallow: /profile
+Disallow: /profile/*
+Disallow: /cart
+Disallow: /cart/*
+Disallow: /checkout
+Disallow: /checkout/*
+Disallow: /account
+Disallow: /account/*
+Disallow: /settings
+Disallow: /settings/*
+Disallow: /api/private
+Disallow: /api/private/*
+Disallow: /api/admin
+Disallow: /api/admin/*
+Disallow: /api/user
+Disallow: /api/user/*
+Disallow: /orders
+Disallow: /orders/*
+Disallow: /wishlist
+Disallow: /wishlist/*
+Disallow: /compare
+Disallow: /compare/*
+
+# منع الوصول لملفات النظام والتكوين
+Disallow: /*.json$
+Disallow: /*.env$
+Disallow: /*.log$
+Disallow: /package.json
+Disallow: /next.config.js
+Disallow: /tsconfig.json
+Disallow: /_next
+Disallow: /static
+Disallow: /__pycache__
+Disallow: /node_modules
+Disallow: /.git
+Disallow: /.vscode
+
+# منع الصفحات المؤقتة والتطوير
+Disallow: /development/
+Disallow: /testing/
+Disallow: /staging/
+Disallow: /demo-3d-components
+Disallow: /temp/
+Disallow: /backup/
+Disallow: /logs/
+
+# منع تتبع معاملات UTM وروابط الإعلانات
+Disallow: /*?*utm_*
+Disallow: /*?*fbclid*
+Disallow: /*?*gclid*
+Disallow: /*?*ref=*
+
+# إعدادات خاصة بمحررات البحث الرئيسية
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 1
+# Google: معدل زحف سريع للمحتوى المحدث
+
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 2
+# Bing: معدل زحف متوسط
+
+User-agent: Slurp
+Allow: /
+Crawl-delay: 3
+# Yahoo: معدل زحف أبطأ
+
+User-agent: DuckDuckBot
+Allow: /
+Crawl-delay: 1
+# DuckDuckGo: زحف سريع ومحترم
+
+User-agent: Baiduspider
+Allow: /
+Crawl-delay: 2
+# Baidu: معدل زحف متوسط
+
+User-agent: YandexBot
+Allow: /
+Crawl-delay: 2
+# Yandex: معدل زحف متوسط
+
+# منع روبوتات السبام والبوتات المشبوهة
+User-agent: AhrefsBot
+Disallow: /
+
+User-agent: MJ12bot
+Disallow: /
+
+User-agent: SemrushBot
+Disallow: /
+
+User-agent: DotBot
+Disallow: /
+
+User-agent: BLEXBot
+Disallow: /
+
+User-agent: XoviBot
+Disallow: /
+
+User-agent: spider
+Disallow: /
+
+User-agent: crawler
+Disallow: /
+
+User-agent: bot
+Disallow: /
+
+# تحديد مواقع خرائط المواقع
+Sitemap: https://celia-fashion.com/api/sitemap.xml
+Sitemap: https://celia-fashion.com/api/sitemap-products.xml
+Sitemap: https://celia-fashion.com/api/sitemap-articles.xml
+Sitemap: https://celia-fashion.com/api/sitemap-images.xml
+Sitemap: https://celia-fashion.com/api/sitemap-videos.xml
+Sitemap: https://celia-fashion.com/api/sitemap-archive.xml
+Sitemap: https://celia-fashion.com/api/sitemap-search.xml
+
+# تحديد النطاق المفضل
+Host: https://celia-fashion.com
+
+# معدل الزحف الافتراضي للبوتات العامة
+Crawl-delay: 1
+
+# مدة انتهاء الروبوتات القديمة
+# expires: 2025-10-31T14:46:57Z
+
+# معلومات الاتصال للاستفسارات التقنية
+# Contact: webmaster@celia-fashion.com

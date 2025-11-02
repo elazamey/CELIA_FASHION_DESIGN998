@@ -1,0 +1,557 @@
+{
+  "report_period": "November 2025",
+  "generated_at": "2025-11-01T08:12:18.119632",
+  "summary": {
+    "total_revenue": 155791,
+    "new_customers": 388,
+    "email_subscribers": 14078,
+    "social_followers": 50399
+  },
+  "detailed_analytics": {
+    "generated_at": "2025-11-01T08:12:18.119638",
+    "period": "آخر 30 يوم",
+    "overview_metrics": {
+      "total_revenue": 155791,
+      "total_orders": 1772,
+      "new_customers": 388,
+      "website_sessions": 15656,
+      "email_subscribers": 14078,
+      "social_followers": 50399
+    },
+    "kpi_trends": {
+      "revenue_growth": "31.5%",
+      "customer_acquisition_growth": "35.4%",
+      "email_list_growth": "20.8%",
+      "social_media_growth": "9.5%",
+      "conversion_rate_improvement": "8.0%"
+    },
+    "traffic_report": {
+      "date_range": "آخر 30 يوم",
+      "total_sessions": 11890,
+      "total_users": 6134,
+      "avg_session_duration": "268 ثانية",
+      "bounce_rate": "40.8%",
+      "sources": {
+        "organic": 4196,
+        "social_media": 2375,
+        "direct": 1165,
+        "email": 912,
+        "paid_ads": 941
+      },
+      "top_pages": [
+        {
+          "page": "الصفحة الرئيسية",
+          "views": 1310
+        },
+        {
+          "page": "صفحة المنتجات",
+          "views": 1238
+        },
+        {
+          "page": "فساتين أنيقة",
+          "views": 726
+        },
+        {
+          "page": "بلايزر عصرية",
+          "views": 642
+        },
+        {
+          "page": "من نحن",
+          "views": 394
+        }
+      ],
+      "hourly_traffic": [
+        {
+          "hour": "00:00",
+          "traffic": 47,
+          "is_peak": false
+        },
+        {
+          "hour": "01:00",
+          "traffic": 45,
+          "is_peak": false
+        },
+        {
+          "hour": "02:00",
+          "traffic": 17,
+          "is_peak": false
+        },
+        {
+          "hour": "03:00",
+          "traffic": 22,
+          "is_peak": false
+        },
+        {
+          "hour": "04:00",
+          "traffic": 12,
+          "is_peak": false
+        },
+        {
+          "hour": "05:00",
+          "traffic": 47,
+          "is_peak": false
+        },
+        {
+          "hour": "06:00",
+          "traffic": 35,
+          "is_peak": false
+        },
+        {
+          "hour": "07:00",
+          "traffic": 50,
+          "is_peak": false
+        },
+        {
+          "hour": "08:00",
+          "traffic": 22,
+          "is_peak": false
+        },
+        {
+          "hour": "09:00",
+          "traffic": 82,
+          "is_peak": false
+        },
+        {
+          "hour": "10:00",
+          "traffic": 273,
+          "is_peak": true
+        },
+        {
+          "hour": "11:00",
+          "traffic": 256,
+          "is_peak": true
+        },
+        {
+          "hour": "12:00",
+          "traffic": 150,
+          "is_peak": false
+        },
+        {
+          "hour": "13:00",
+          "traffic": 121,
+          "is_peak": false
+        },
+        {
+          "hour": "14:00",
+          "traffic": 243,
+          "is_peak": true
+        },
+        {
+          "hour": "15:00",
+          "traffic": 274,
+          "is_peak": true
+        },
+        {
+          "hour": "16:00",
+          "traffic": 53,
+          "is_peak": false
+        },
+        {
+          "hour": "17:00",
+          "traffic": 149,
+          "is_peak": false
+        },
+        {
+          "hour": "18:00",
+          "traffic": 124,
+          "is_peak": false
+        },
+        {
+          "hour": "19:00",
+          "traffic": 186,
+          "is_peak": true
+        },
+        {
+          "hour": "20:00",
+          "traffic": 244,
+          "is_peak": true
+        },
+        {
+          "hour": "21:00",
+          "traffic": 123,
+          "is_peak": false
+        },
+        {
+          "hour": "22:00",
+          "traffic": 44,
+          "is_peak": false
+        },
+        {
+          "hour": "23:00",
+          "traffic": 25,
+          "is_peak": false
+        }
+      ],
+      "device_breakdown": {
+        "mobile": 71.36353054704256,
+        "desktop": 25.951853915249778,
+        "tablet": 7.402100554044077
+      },
+      "growth_metrics": {
+        "sessions_growth": "-3.7%",
+        "users_growth": "10.0%",
+        "conversion_improvement": "8.1%"
+      }
+    },
+    "social_media_report": {
+      "platforms": {
+        "instagram": {
+          "followers": 45149,
+          "follower_growth": "4.9%",
+          "engagement_rate": "3.2%",
+          "reach": 65566,
+          "impressions": 13021,
+          "profile_visits": 3402,
+          "website_clicks": 568,
+          "top_performing_post": {
+            "content": "فستان الأناقة الجديد - متوفر بألوان متعددة ✨",
+            "engagement": 1319,
+            "reach": 8279
+          }
+        },
+        "twitter": {
+          "followers": 18314,
+          "follower_growth": "2.4%",
+          "engagement_rate": "6.7%",
+          "reach": 75347,
+          "impressions": 82747,
+          "profile_visits": 3273,
+          "website_clicks": 427,
+          "top_performing_post": {
+            "content": "نصيحة أناقة: امزجي القطع الكلاسيكية مع الإكسسوارات العصرية",
+            "engagement": 1278,
+            "reach": 13635
+          }
+        },
+        "tiktok": {
+          "followers": 27425,
+          "follower_growth": "11.0%",
+          "engagement_rate": "4.4%",
+          "reach": 91860,
+          "impressions": 155309,
+          "profile_visits": 931,
+          "website_clicks": 990,
+          "top_performing_post": {
+            "content": "تحدي تنسيق الإطلالة في 60 ثانية",
+            "engagement": 650,
+            "reach": 18152
+          }
+        },
+        "snapchat": {
+          "followers": 6569,
+          "follower_growth": "3.7%",
+          "engagement_rate": "7.8%",
+          "reach": 66457,
+          "impressions": 165471,
+          "profile_visits": 1809,
+          "website_clicks": 519,
+          "top_performing_post": {
+            "content": "خلف الكواليس: جلسة تصوير المجموعة الجديدة",
+            "engagement": 235,
+            "reach": 11031
+          }
+        }
+      },
+      "overall_metrics": {
+        "total_followers": 97457,
+        "avg_engagement_rate": "6.1%",
+        "total_website_traffic": 2504,
+        "best_performing_platform": "instagram"
+      },
+      "content_insights": {
+        "best_posting_times": [
+          "10:00 صباحاً",
+          "2:00 ظهراً",
+          "7:00 مساءً"
+        ],
+        "top_hashtags": [
+          "#CeliaFashion",
+          "#أزياء_نسائية",
+          "#موضة_راقية",
+          "#ستايل_عصري"
+        ],
+        "content_types_performance": {
+          "product_showcase": "أداء ممتاز",
+          "style_tips": "أداء جيد جداً",
+          "behind_scenes": "أداء جيد",
+          "user_generated": "أداء متوسط"
+        }
+      }
+    },
+    "email_marketing_report": {
+      "campaigns": {
+        "welcome": {
+          "emails_sent": 2927,
+          "open_rate": "24.7%",
+          "click_rate": "4.7%",
+          "conversion_rate": "4.2%",
+          "unsubscribe_rate": "0.83%",
+          "revenue_generated": 15911
+        },
+        "abandoned_cart": {
+          "emails_sent": 7003,
+          "open_rate": "28.9%",
+          "click_rate": "3.9%",
+          "conversion_rate": "2.5%",
+          "unsubscribe_rate": "0.94%",
+          "revenue_generated": 12844
+        },
+        "product_launch": {
+          "emails_sent": 6568,
+          "open_rate": "21.1%",
+          "click_rate": "6.6%",
+          "conversion_rate": "4.2%",
+          "unsubscribe_rate": "0.12%",
+          "revenue_generated": 17293
+        },
+        "seasonal": {
+          "emails_sent": 2474,
+          "open_rate": "28.2%",
+          "click_rate": "4.2%",
+          "conversion_rate": "2.1%",
+          "unsubscribe_rate": "0.84%",
+          "revenue_generated": 30274
+        }
+      },
+      "automation": {
+        "welcome_series": {
+          "subscribers_entered": 469,
+          "completion_rate": "85.7%",
+          "conversion_rate": "13.9%"
+        },
+        "abandoned_cart": {
+          "emails_triggered": 1614,
+          "recovery_rate": "18.7%",
+          "revenue_recovered": 10973
+        },
+        "reactivation": {
+          "inactive_customers_targeted": 481,
+          "reactivation_rate": "10.3%"
+        }
+      },
+      "list_metrics": {
+        "total_subscribers": 18150,
+        "monthly_growth": "7.6%",
+        "active_subscribers": "66.6%",
+        "avg_list_health_score": "84.9%"
+      },
+      "best_practices": {
+        "optimal_send_times": [
+          "10:00 صباحاً الثلاثاء",
+          "2:00 ظهراً الخميس",
+          "7:00 مساءً السبت"
+        ],
+        "top_subject_lines": [
+          "عرض خاص لك فقط! خصم 25%",
+          "مجموعة جديدة وصلت ✨",
+          "آخر فرصة - عرض محدود"
+        ],
+        "segmentation_performance": {
+          "vip_customers": "أداء ممتاز - 45% معدل فتح",
+          "new_subscribers": "أداء جيد - 35% معدل فتح",
+          "inactive_customers": "أداء متوسط - 20% معدل فتح"
+        }
+      }
+    },
+    "sales_report": {
+      "overview": {
+        "total_revenue": 143412,
+        "total_orders": 1964,
+        "avg_order_value": 319,
+        "conversion_rate": "4.6%",
+        "revenue_growth": "16.0%"
+      },
+      "channels": {
+        "website": {
+          "revenue": 100388.4,
+          "orders": 1374,
+          "conversion_rate": "5.2%"
+        },
+        "social_commerce": {
+          "revenue": 35853.0,
+          "orders": 491,
+          "conversion_rate": "2.7%"
+        },
+        "marketplace": {
+          "revenue": 7170.6,
+          "orders": 98,
+          "conversion_rate": "4.5%"
+        }
+      },
+      "bestsellers": [
+        {
+          "product_name": "فستان الأناقة الكلاسيكي",
+          "category": "فساتين",
+          "units_sold": 76,
+          "revenue": 18315
+        },
+        {
+          "product_name": "بلايزر العمل الأنيق",
+          "category": "ملابس عمل",
+          "units_sold": 104,
+          "revenue": 12614
+        },
+        {
+          "product_name": "تنورة الموضة العصرية",
+          "category": "تنانير",
+          "units_sold": 95,
+          "revenue": 13697
+        }
+      ],
+      "categories": {
+        "فساتين": {
+          "revenue_share": 35,
+          "growth": 25
+        },
+        "ملابس عمل": {
+          "revenue_share": 28,
+          "growth": 18
+        },
+        "تنانير": {
+          "revenue_share": 20,
+          "growth": 15
+        },
+        "إكسسوارات": {
+          "revenue_share": 17,
+          "growth": 30
+        }
+      },
+      "customer_insights": {
+        "new_vs_returning": {
+          "new_customers": "40.8%",
+          "returning_customers": "58.8%"
+        },
+        "geographic_distribution": {
+          "الرياض": "29.2%",
+          "جدة": "26.9%",
+          "الدمام": "19.6%",
+          "أخرى": "20.0%"
+        }
+      }
+    },
+    "customer_behavior_report": {
+      "segments": {
+        "vip_customers": {
+          "count": 97,
+          "avg_ltv": 3439,
+          "purchase_frequency": "5.8 مرات/شهر",
+          "contribution_to_revenue": "41.5%"
+        },
+        "loyal_customers": {
+          "count": 439,
+          "avg_ltv": 1990,
+          "purchase_frequency": "2.3 مرات/شهر",
+          "contribution_to_revenue": "29.1%"
+        },
+        "new_customers": {
+          "count": 430,
+          "avg_first_purchase": 238,
+          "conversion_rate": "15.1%",
+          "retention_rate": "62.6%"
+        },
+        "at_risk_customers": {
+          "count": 121,
+          "last_purchase_days": 73,
+          "reactivation_opportunity": "17.4%"
+        }
+      },
+      "patterns": {
+        "seasonal_trends": {
+          "spring": "نمو 25% في الفساتين الخفيفة",
+          "summer": "ذروة مبيعات الملابس الصيفية",
+          "fall": "إقبال على البلايزر والمعاطف",
+          "winter": "نمو في الملابس الدافئة"
+        },
+        "weekly_patterns": {
+          "highest_sales_day": "الخميس",
+          "best_conversion_day": "الثلاثاء",
+          "highest_traffic_day": "الجمعة"
+        },
+        "product_affinity": [
+          {
+            "product_pair": "فستان + إكسسوار",
+            "frequency": "65%"
+          },
+          {
+            "product_pair": "بلايزر + تنورة",
+            "frequency": "45%"
+          },
+          {
+            "product_pair": "حقيبة + حذاء",
+            "frequency": "35%"
+          }
+        ]
+      },
+      "retention_metrics": {
+        "overall_retention_rate": "68.4%",
+        "churn_rate": "15.9%",
+        "avg_customer_lifespan": "8 شهر"
+      },
+      "engagement_metrics": {
+        "email_engagement": "32.2%",
+        "social_media_engagement": "7.0%",
+        "website_return_visits": "39.2%"
+      }
+    },
+    "recommendations": []
+  },
+  "recommendations": [],
+  "next_month_plan": {
+    "content_calendar": {
+      "posts_per_week": 5,
+      "themes": [
+        "منتجات جديدة",
+        "نصائح أناقة",
+        "تفاعل مع المتابعين",
+        "خلف الكواليس"
+      ],
+      "special_campaigns": [
+        "عرض منتصف الشهر",
+        "مسابقة نهاية الشهر"
+      ]
+    },
+    "email_marketing": {
+      "newsletters": 4,
+      "promotional_emails": 8,
+      "automated_sequences": [
+        "ترحيب",
+        "سلة مهجورة",
+        "إعادة تفعيل"
+      ]
+    },
+    "promotions": [
+      "عرض ترحيب العملاء الجدد",
+      "عرض منتصف الشهر للعملاء المميزين",
+      "عرض نهاية الشهر للعملاء غير النشطين"
+    ],
+    "seo_improvements": [
+      "تحديث كلمات مفتاحية موسمية",
+      "تحسين صفحات المنتجات الجديدة",
+      "إضافة محتوى مدونة جديد"
+    ]
+  },
+  "loyalty_performance": {
+    "total_customers": 1,
+    "tier_distribution": {
+      "bronze": 0,
+      "silver": 0,
+      "gold": 1,
+      "platinum": 0
+    },
+    "points_statistics": {
+      "total_points_issued": 2500,
+      "total_points_redeemed": 0,
+      "average_points_per_customer": 2500.0
+    },
+    "referral_statistics": {
+      "total_referrals": 0,
+      "successful_referrals": 3,
+      "conversion_rate": 0
+    },
+    "engagement_metrics": {
+      "active_members": 0,
+      "redemption_rate": 0.0,
+      "retention_rate": 0.0
+    }
+  }
+}
